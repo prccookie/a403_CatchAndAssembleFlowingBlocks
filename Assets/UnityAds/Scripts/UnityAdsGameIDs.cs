@@ -3,7 +3,6 @@
 /// </summary>
 public static class UnityAdsGameIDs
 {
-    public const string Android_GameID = "";
-
-    public const string iOS_GameID = "";
+	  public const string Android_GameID = "5646275";
+	  public const string iOS_GameID     = "5646274";
 }

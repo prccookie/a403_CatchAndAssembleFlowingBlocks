@@ -6,9 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Sample_ReflekDot/Scenes/StartScene.unity
-    guid: 638cff7cb4a5848b8bcb99a47bbdb616
+    path: Assets/Scenes/TitleScene.unity
+    guid: bb74ec0d8ffa45744a93b5ba32b929fe
   - enabled: 1
-    path: Assets/Sample_ReflekDot/Scenes/MainScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/MainScene.unity
+    guid: 9cd965e71d09b584ca3c3315d9318ce6
+  - enabled: 0
+    path: Assets/Scenes/MainScene_0.unity
+    guid: a41ff1e3e1aba92439d4483a68820827
   m_configObjects: {}
