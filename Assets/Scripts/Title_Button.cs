@@ -39,42 +39,42 @@ public class Title_Button : MonoBehaviour, IPointerClickHandler
         if (mynameNO2 == "B")
         {
             if (!TitleManager._bgm)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "b")
         {
             if (TitleManager._bgm)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "S")
         {
             if (!TitleManager._se)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "s")
         {
             if (TitleManager._se)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "Z")
         {
             if (!TitleManager._zoom)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "z")
         {
             if (TitleManager._zoom)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }

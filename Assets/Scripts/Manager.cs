@@ -158,7 +158,7 @@ public class Manager : MonoBehaviour
         if (mode == 0)
         {
             str1 = "たくさん";
-            TXMode.text = "とくてん\n\nのこり";
+            TXMode.text = "<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF red\">とくてん</font>\n\n<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF orange\">のこり</font>";
             highscore1 = PlayerPrefs.GetInt("HIGHSCORE_" + level + "_1", 0);
             highscore2 = PlayerPrefs.GetInt("HIGHSCORE_" + level + "_2", 0);
             highscore3 = PlayerPrefs.GetInt("HIGHSCORE_" + level + "_3", 0);
@@ -168,7 +168,8 @@ public class Manager : MonoBehaviour
         else if (mode == 1)
         {
             str1 = "てばやく";
-            TXMode.text = "あと\n\nじかん";
+            TXMode.text = "<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF red\">あと</font>\n\n<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF orange\">じかん</font>";
+            /*<font="07nikumarufont SDF" material="07nikumarufont SDF red">あと</font>\n\n<font="07nikumarufont SDF" material="07nikumarufont SDF orange">のこり</font>*/
             hightime1 = PlayerPrefs.GetFloat("HIGHTIME_" + level + "_1", 999.90f);
             hightime2 = PlayerPrefs.GetFloat("HIGHTIME_" + level + "_2", 999.91f);
             hightime3 = PlayerPrefs.GetFloat("HIGHTIME_" + level + "_3", 999.92f);
@@ -178,7 +179,7 @@ public class Manager : MonoBehaviour
         else if (mode == 2)
         {
             str1 = "ひたすら";
-            TXMode.text = "とくてん\n\nじかん";
+            TXMode.text = "<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF red\">とくてん</font>\n\n<font=\"07nikumarufont SDF\" material=\"07nikumarufont SDF orange\">じかん</font>";
             TextModeC3.SetActive(false);
         }
         //共通

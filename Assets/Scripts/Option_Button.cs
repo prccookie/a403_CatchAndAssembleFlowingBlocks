@@ -32,42 +32,42 @@ public class Option_Button : MonoBehaviour, IPointerClickHandler
         if (mynameNO2 == "B")
         {
             if (!manager._bgm)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "b")
         {
             if (manager._bgm)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "S")
         {
             if (!manager._se)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "s")
         {
             if (manager._se)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "Z")
         {
             if (!manager._zoom)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
         else if (mynameNO2 == "z")
         {
             if (manager._zoom)
-                image01.color = Color.white;
+                image01.color = Color.black;
             else
                 image01.color = Color.cyan;
         }
