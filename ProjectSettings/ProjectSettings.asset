@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: "\u30AC\u30EB\u30D2JAPAN\u682A\u5F0F\u4F1A\u793E"
-  productName: "\uFF1F\uFF1F\uFF1F"
+  productName: "\u306A\u304C\u308C\u308B\u30D6\u30ED\u30C3\u30AF\u3092\u3072\u308D\u3063\u3066\u304F\u307F\u305F\u3066\u3088\u3046"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -155,9 +155,9 @@ PlayerSettings:
   androidSupportedAspectRatio: 1
   androidMaxAspectRatio: 2.1
   applicationIdentifier:
-    Android: com.garhijp.noname
+    Android: com.garhijp.BlockFlowBuilder
     Standalone: com.DefaultCompany.2DProject
-    iPhone: com.garhijp.osakanasodateteosushinishiyou
+    iPhone: com.garhijp.BlockFlowBuilder
   buildNumber:
     Standalone: 0
     iPhone: 0
@@ -848,7 +848,7 @@ PlayerSettings:
     Game Performance: 0
     Purchasing: 0
     UDP: 0
-    Unity Ads: 0
+    Unity Ads: 1
   luminIcon:
     m_Name: 
     m_ModelFolderPath: 
@@ -862,10 +862,10 @@ PlayerSettings:
     m_VersionName: 
   apiCompatibilityLevel: 6
   activeInputHandler: 0
-  cloudProjectId: e42de460-a6f1-4483-9b3d-793b6ab783d4
+  cloudProjectId: f66f8d57-2496-4b1d-a433-c7a136518747
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: "\u304A\u3055\u304B\u306A\u305D\u3060\u3066\u3066\u304A\u3059\u3057\u306B\u3057\u3088\u3046"
+  projectName: "\u306A\u304C\u308C\u308B\u30D6\u30ED\u30C3\u30AF\u3092\u3072\u308D\u3063\u3066\u304F\u307F\u305F\u3066\u3088\u3046"
   organizationId: garhijapan-sdgs
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0

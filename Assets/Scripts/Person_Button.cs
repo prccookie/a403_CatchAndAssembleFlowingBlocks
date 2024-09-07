@@ -78,7 +78,7 @@ public class Person_Button : MonoBehaviour, IPointerClickHandler
     {
         if (manager.playgame == 1 && !manager.pausegame)
         {
-            Debug.Log("clicked");
+            //Debug.Log("clicked");
             if (manager.worker_tap[_worker] && manager.worker_mae[_worker])
             {
                 manager.worker_tap[_worker] = false;

@@ -32,44 +32,80 @@ public class Option_Button : MonoBehaviour, IPointerClickHandler
         if (mynameNO2 == "B")
         {
             if (!manager._bgm)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
         else if (mynameNO2 == "b")
         {
             if (manager._bgm)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
         else if (mynameNO2 == "S")
         {
             if (!manager._se)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
         else if (mynameNO2 == "s")
         {
             if (manager._se)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
         else if (mynameNO2 == "Z")
         {
             if (!manager._zoom)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
         else if (mynameNO2 == "z")
         {
             if (manager._zoom)
+            {
                 image01.color = Color.black;
+                this.transform.localScale = new Vector3(0.6f, 0.6f, 0.6f);
+            }
             else
+            {
                 image01.color = Color.cyan;
+                this.transform.localScale = new Vector3(1, 1, 1);
+            }
         }
     }
 

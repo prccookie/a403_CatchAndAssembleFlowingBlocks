@@ -83,9 +83,9 @@ public class Title : MonoBehaviour
 
     //ボタン位置調整用
     [SerializeField]
-    private GameObject Button_1;
+    private GameObject Button_L;
     [SerializeField]
-    private GameObject Button_2;
+    private GameObject Button_R;
     [SerializeField]
     private GameObject Button_3;
     [SerializeField]
@@ -157,12 +157,21 @@ public class Title : MonoBehaviour
         TXTi_h.text = TXTi_h.text.Replace(".", "<size=7>");
         TXTi_i.text = string.Format("{0:0.0}</size>\n{1:0.0}</size>\n{2:0.0}</size>", hightime_i_1, hightime_i_2, hightime_i_3);
         TXTi_i.text = TXTi_i.text.Replace(".", "<size=7>");
-
+        
         Debug.Log(Screen.height+","+ Screen.width+","+Screen.height/ (float)Screen.width);
-        //縦長の場合、タイトルロゴとボタン1の位置を下げる
-        if (Title_Image.transform.position.y > Title_Blank.transform.position.y)
+        //横長の場合、タイトルロゴとボタンの位置を左右に広げる
+        if (Screen.height / (float)Screen.width < 0.7f)
         {
-            Button_1.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position);
+            Button_R.transform.position += (Title_Image.transform.position - Title_Blank.transform.position)/2;
+            Button_L.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position)/2;
+            Button_3.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position);
+            Title_Image.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position);
+        }
+        else if (Screen.width / (float)Screen.height < 0.7f)
+        {
+            Button_R.transform.position += (Title_Image.transform.position - Title_Blank.transform.position)/2;
+            Button_L.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position)/2;
+            Button_3.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position);
             Title_Image.transform.position -= (Title_Image.transform.position - Title_Blank.transform.position);
         }
         audioSource = GetComponent<AudioSource>();
@@ -184,9 +193,6 @@ public class Title : MonoBehaviour
         {
             TXmode.text = "ひたすら";
         }
-        //ボタン2と3を1と4の間に等間隔で配置する
-        Button_2.transform.position = (Button_4.transform.position - Button_1.transform.position) / 3 + Button_1.transform.position;
-        Button_3.transform.position = (Button_4.transform.position - Button_1.transform.position) / 3 * 2 + Button_1.transform.position;
 
         if (gamenNO == 0)
         {

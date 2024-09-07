@@ -36,7 +36,7 @@ public class Sakana : MonoBehaviour
     Vector2 table2_1;//目的地2
     Vector2 table2_2;//目的地2b
 
-    GameObject[] table3s = new GameObject[6];
+    //GameObject[] table3s = new GameObject[6];
 
     float timer;
 
@@ -80,7 +80,7 @@ public class Sakana : MonoBehaviour
         conv_objects[1] = manager.Conveyor_R;
         if (on_trig == 0)
         {
-            if(status == 0)
+            if (status == 0)
             {
                 if (this.transform.position.x > 0)
                 {
@@ -115,6 +115,14 @@ public class Sakana : MonoBehaviour
                     on_trig++;
                     timer = 0;
                 }
+            }
+            else
+            {
+                //on_trigが0のままstatusが2以上になるのは、本来はありえない 
+                //ありえないので生成しなおす
+                generater.Tsumikigenerate(suisoNO, netaNO);
+                Debug.Log("生成しなおす");
+                Destroy(this.gameObject);
             }
         }
         if (on_trig == 1)

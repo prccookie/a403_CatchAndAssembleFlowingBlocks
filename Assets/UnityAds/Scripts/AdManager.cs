@@ -32,6 +32,9 @@ IUnityAdsShowListener
 
     string ios_gameId = "";
 
+
+    [Header("バナー広告の表示位置")] public BPos bannerPosition = BPos.BOTTOM_CENTER;
+
     // BannerID
     const string ios_bannerPlacementId = "Banner_iOS";
 
@@ -157,7 +160,7 @@ IUnityAdsShowListener
     {
         if (!_isLoading && _initializationAds)
         {
-            LoadBannerAds();
+            LoadBannerAds(bannerPosition);
             LoadInterstitialAds();
             _isLoading = true;
         }
