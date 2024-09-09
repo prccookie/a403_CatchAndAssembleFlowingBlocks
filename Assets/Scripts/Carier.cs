@@ -22,19 +22,19 @@ public class Carier : MonoBehaviour
         float clampedPosY = Mathf.Clamp(transform.localPosition.y, -2.0f, 2.0f);
         transform.localPosition = new Vector2(clampedPosX, clampedPosY);
 
-        if(transform.localPosition.x == -6.0 && transform.localPosition.y < 2.0)
+        if(transform.localPosition.x <= -6.0 && transform.localPosition.y < 2.0)
         {
             this.gameObject.transform.position += transform.up * Time.deltaTime * 2;
         }
-        if (transform.localPosition.y == 2.0 && transform.localPosition.x < 6.0)
+        if (transform.localPosition.y >= 2.0 && transform.localPosition.x < 6.0)
         {
             this.gameObject.transform.position += transform.right * Time.deltaTime * 2;
         }
-        if (transform.localPosition.x == 6.0 && transform.localPosition.y > -2.0)
+        if (transform.localPosition.x >= 6.0 && transform.localPosition.y > -2.0)
         {
             this.gameObject.transform.position -= transform.up * Time.deltaTime * 2;
         }
-        if (transform.localPosition.y == -2.0 && transform.localPosition.x > -6.0)
+        if (transform.localPosition.y <= -2.0 && transform.localPosition.x > -6.0)
         {
             this.gameObject.transform.position -= transform.right * Time.deltaTime * 2;
         }

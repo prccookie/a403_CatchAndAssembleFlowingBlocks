@@ -252,7 +252,7 @@ public class Title : MonoBehaviour
         Manager._se = _se;
         Manager._zoom = _zoom;
         AdsCount_sta++;
-        //Manager.AdsCount = AdsCount + 1;
+        //Manager.AdsCount = AdsCount;
 
         // イベントから削除
         SceneManager.sceneLoaded -= GameSceneLoaded;

@@ -30,6 +30,8 @@ public class Manager : MonoBehaviour
     public bool _se = true;//SE
     //[System.NonSerialized]
     public bool _zoom = false;//Zoom
+    //[System.NonSerialized]
+    public int AdsCount;//動画広告用カウント、Titleから入力
     private int countdown = 3;//カウントダウンSE
     [System.NonSerialized] 
     public int seihin_min;//注文製品最小番号、難易度により変更
