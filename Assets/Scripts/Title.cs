@@ -77,6 +77,8 @@ public class Title : MonoBehaviour
     private static int AdsCount_sta = 0;//動画広告用カウント、Staticで保持
     [System.NonSerialized]
     public bool Ads_Mobvie;//動画広告用boolカウント
+    [System.NonSerialized]
+    public bool Ads_MobvieEnd;//動画広告用boolカウント
 
     [SerializeField]
     private TextMeshProUGUI TXmode; //Title_Sub用ゲームモード表示
@@ -105,10 +107,15 @@ public class Title : MonoBehaviour
     void Start()
     {
         Debug.Log("AdsCount_sta = " + AdsCount_sta);
-        if (AdsCount_sta >= 5) 
+        if (AdsCount_sta >= 5 && !Ads_MobvieEnd) 
+        {
+            Ads_Mobvie = true;
+        }
+        if (Ads_MobvieEnd)
         {
             AdsCount_sta = 0;
-            Ads_Mobvie = true;
+            Ads_Mobvie = false;
+            Ads_MobvieEnd = false;
         }
         TXSc_e = TextSc_e.GetComponent<TextMeshProUGUI>();
         TXSc_n = TextSc_n.GetComponent<TextMeshProUGUI>();

@@ -42,7 +42,7 @@ public class Ads : MonoBehaviour
                 Debug.Log("動画広告_if文");
                 _adManager.ShowInterstitialAds(); //動画広告表示
                 _interstitialDisplayed = true; //動画広告表示済にする
-                TitleManager.Ads_Mobvie = false;
+                TitleManager.Ads_MobvieEnd = true;
             }
         }
     }
